@@ -1,0 +1,27 @@
+{
+  "name": "Ruixing Metal Technology (Lianyungang) Co., Ltd.",
+  "short_name": "Ruixing",
+  "description": "Ruixing Metal Technology (Lianyungang) Co., Ltd. supplies stainless steel sheets, coils and pipes with inquiry-based quotations.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/image/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/image/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/image/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
